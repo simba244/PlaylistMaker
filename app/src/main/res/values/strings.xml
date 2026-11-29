@@ -16,6 +16,7 @@
     <string name="support_email">mail@example.com</string>
     <string name="support_email_subject">Сообщение разработчикам и разработчицам приложения Playlist Maker</string>
     <string name="support_email_body">Спасибо разработчикам и разработчицам за крутое приложение!</string>
+    <string name="support_email_client_unavailable">Почтовый клиент недоступен</string>
     <string name="user_agreement_url">https://yandex.ru/legal/practicum_offer/</string>
 
     <string name="search_title">Поиск</string>

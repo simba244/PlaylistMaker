@@ -1,10 +1,12 @@
 package com.example.playlistmaker
 
+import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
 import android.widget.ImageView
 import android.widget.TextView
+import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 
 class SettingsActivity : AppCompatActivity() {
@@ -32,7 +34,11 @@ class SettingsActivity : AppCompatActivity() {
             supportIntent.putExtra(Intent.EXTRA_EMAIL, arrayOf(getString(R.string.support_email)))
             supportIntent.putExtra(Intent.EXTRA_SUBJECT, getString(R.string.support_email_subject))
             supportIntent.putExtra(Intent.EXTRA_TEXT, getString(R.string.support_email_body))
-            startActivity(supportIntent)
+            try {
+                startActivity(supportIntent)
+            } catch (_: ActivityNotFoundException) {
+                Toast.makeText(this, R.string.support_email_client_unavailable, Toast.LENGTH_SHORT).show()
+            }
         }
 
         val agreementButton = findViewById<TextView>(R.id.button_agreement)
