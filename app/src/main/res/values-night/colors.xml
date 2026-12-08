@@ -1,0 +1,12 @@
+<resources>
+    <color name="background_main_screen">#1A1B22</color>
+    <color name="background_settings_screen">#1A1B22</color>
+    <color name="text_settings">#FFFFFFFF</color>
+    <color name="icon_settings">#FFFFFFFF</color>
+
+    <color name="icon_settings_item">@color/icon_settings</color>
+
+    <color name="search_field_background">#FFFFFF</color>
+    <color name="search_field_hint">@color/search_field_text</color>
+    <color name="search_field_text">#1A1B22</color>
+</resources>
