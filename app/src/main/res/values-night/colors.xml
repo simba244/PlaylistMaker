@@ -9,4 +9,7 @@
     <color name="search_field_background">#FFFFFF</color>
     <color name="search_field_hint">@color/search_field_text</color>
     <color name="search_field_text">#1A1B22</color>
+    <color name="track_title">@color/white</color>
+    <color name="track_details">@color/white</color>
+    <color name="track_arrow">@color/white</color>
 </resources>

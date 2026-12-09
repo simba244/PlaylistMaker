@@ -23,4 +23,12 @@
     <dimen name="search_input_padding">36dp</dimen>
     <dimen name="search_icon_size">16dp</dimen>
     <dimen name="search_clear_touch_width">40dp</dimen>
+    <dimen name="track_artwork_size">45dp</dimen>
+    <dimen name="track_artwork_radius">2dp</dimen>
+    <dimen name="track_padding_start">13dp</dimen>
+    <dimen name="track_padding_end">12dp</dimen>
+    <dimen name="track_text_gap">8dp</dimen>
+    <dimen name="track_details_text_size">11sp</dimen>
+    <dimen name="track_separator_size">13dp</dimen>
+    <dimen name="track_list_top_margin">16dp</dimen>
 </resources>
